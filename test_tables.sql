@@ -8,4 +8,4 @@ CREATE TABLE mart.f_sales_fact (
 )
 COMMENT = 'This table stores sales information';
 
-CREATE VIEW mart.vw_sales AS SELECT sale_id,class_1  FROM mart.f_sales_fact;
+CREATE VIEW mart.vw_sales AS SELECT *  FROM mart.f_sales_fact;
